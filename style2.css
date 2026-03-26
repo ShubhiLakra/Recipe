@@ -1,0 +1,173 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8f2;
+    color: #333;
+    line-height: 1.8;
+    padding: 20px;
+}
+
+
+header {
+    background-color: #e67e22;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+
+nav {
+    margin-top: 10px;
+    line-height: 2;
+}
+
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0 6px;
+    transition: color 0.3s ease;
+}
+
+
+nav a:hover {
+    color: #ffe0b2;
+    text-decoration: underline;
+}
+
+
+.center-heading {
+    text-align: center;
+}
+
+
+.recipe-section {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+
+.recipe-section h2 {
+    color: #d35400;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+
+.recipe-image {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+
+.recipe-section p {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+
+.recipe-section h3 {
+    color: #e67e22;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    font-size: 24px;
+    border-bottom: 2px solid #f5cba7;
+    padding-bottom: 5px;
+}
+
+
+.recipe-section ul {
+    margin-left: 25px;
+    margin-bottom: 20px;
+}
+
+.recipe-section ul li {
+    margin-bottom: 10px;
+    font-size: 17px;
+}
+
+
+.recipe-section ol {
+    margin-left: 25px;
+    margin-bottom: 20px;
+}
+
+.recipe-section ol li {
+    margin-bottom: 15px;
+    font-size: 17px;
+    text-align: justify;
+}
+
+
+footer {
+    margin-top: 40px;
+    text-align: center;
+    background-color: #e67e22;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 26px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px 3px;
+        font-size: 14px;
+    }
+
+    .recipe-section {
+        padding: 20px;
+    }
+
+    .recipe-section h2 {
+        font-size: 24px;
+    }
+
+    .recipe-section h3 {
+        font-size: 20px;
+    }
+
+    .recipe-section p,
+    .recipe-section ul li,
+    .recipe-section ol li {
+        font-size: 16px;
+    }
+
+    .recipe-image {
+        max-width: 100%;
+    }
+}
